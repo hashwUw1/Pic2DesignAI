@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pic2Design AI</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Pic2Design AI</h1>
+        <nav>
+            <a href="#how-it-works">How it Works</a>
+            <a href="#pricing">Pricing</a>
+            <a href="#upload">Upload Photo</a>
+        </nav>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section class="hero">
+        <h2>Turn Any Photo Into a Beautiful Design</h2>
+        <p>Upload a picture and let AI create a stunning design for you in seconds.</p>
+        <div class="hero-buttons">
+            <button onclick="showUpload()">Upload Photo</button>
+            <button onclick="alert('You get 1 free credit daily!')">Try Free (1 Credit Daily)</button>
+        </div>
+    </section>
+
+    <!-- HOW IT WORKS -->
+    <section id="how-it-works">
+        <h2>How It Works</h2>
+        <div class="steps">
+            <div class="step">
+                <h3>📸 Upload Photo</h3>
+                <p>Choose a photo from your device or take one with your camera.</p>
+            </div>
+            <div class="step">
+                <h3>🤖 AI Analyzes</h3>
+                <p>AI understands colors, shapes, style, and mood of your image.</p>
+            </div>
+            <div class="step">
+                <h3>🎨 Get Design</h3>
+                <p>Instantly get website, app, social media, or branding design suggestions.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- PRICING SECTION -->
+    <section id="pricing">
+        <h2>Pricing</h2>
+        <div class="pricing-cards">
+            <div class="card">
+                <h3>Free</h3>
+                <p>1 credit daily</p>
+                <p>AI design from photo</p>
+                <button onclick="alert('You get 1 free credit daily!')">Try Free</button>
+            </div>
+            <div class="card">
+                <h3>Pro Pack</h3>
+                <p>5 credits = $10</p>
+                <p>Instant access to more designs</p>
+                <button onclick="buyCredits()">Buy 5 Credits</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- UPLOAD SECTION -->
+    <section id="upload">
+        <h2>Upload Photo</h2>
+        <input type="file" id="photoInput" accept="image/*">
+        <button onclick="generateDesign()">Generate Design (1 Credit)</button>
+        <p id="creditInfo">Credits Remaining: 1</p>
+        <div id="designResult"></div>
+    </section>
+
+    <footer>
+        <p>© 2026 Pic2Design AI. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
